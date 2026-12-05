@@ -49,173 +49,92 @@
 
 
 <details>
-<summary align="center">ㅤㅤㅤㅤㅤ 🌎</summary>
+<summary align="center">ㅤㅤㅤㅤㅤ ⭐🌧️</summary>
 
 <div align="center">
-Crash, smash, rock, mash up
-Crash, smash, rock, mash up
+끝까지 놓지 않았었다면
+  
+우린 다시 행복해졌을까
 
-Ooh, take what you want
-Ooh, take what you want
+소용없다 다 소용없다 소용없대도
 
-돈, 멋, 명예, love and what?
-don, meot, myeong-ye, love and what?
+생각이 자꾸 머릿속에서 자라나
 
-Ooh, take what you want
-Ooh, take what you want
+좀 더 잘했으면 잘됐을까
 
+반대로 했다면 넌 웃었을까
 
-Life's too fast
-Life's too fast
+부질없다 다 부질없다 다 아는데도
 
-뭘 더 참아? 이젠 됐어 (what you want?)
-mwol deo chama? ijen dwaesseo (what you want?)
+후회가 자꾸 가슴속에서 커져 가
 
-I want to see the whole world
-I want to see the whole world
+결국 혼자 남겨진 이 밤
 
-도장 찍어, 나의 passport (what you want?)
-dojang jjigeo, naui passport (what you want?)
+우리의 추억이 별들이 되어
 
+머리 위로 내려요
 
-Well, 이마에 피도 안 말랐을 때 계획한 행보
-Well, ima-e pido an mallasseul ttae gyehoekan haengbo
+끝없이 쏟아져요
 
-(What you want?)
-(What you want?)
+함께했었던 아름다웠던
 
-바라던 걸 찾아 집을 떠나, what we came for
-baradeon geol chaja jibeul tteona, what we came for
+순간들이 반짝이며
 
+나에게 들어와요
 
-Crash, smash, rock, mash up
-Crash, smash, rock, mash up
+맘속에서 빛나요
 
-Ooh, take what you want
-Ooh, take what you want
+오늘도 나는
 
-돈, 멋, 명예, love and what?
-don, meot, myeong-ye, love and what?
+우리 그때의 모습 그대로
 
-Ooh, take what you want
-Ooh, take what you want
+잊지 못해요
 
+다시 누굴 사랑할 수 있다면
 
-적당히론 배가 차지 않아 (않아)
-jeokdanghiron baega chaji ana (ana)
+그때보다 더 좋을 수 있을까
 
-들이켜, yuh, 마치 하마 (하마)
-deurikyeo, yuh, machi hama (hama)
+쓸데없다 다 의미 없다고 되뇔 때
 
-Smelling like a teen, 마치 Nirvana (Nirvana)
-Smelling like a teen, machi Nirvana (Nirvana)
+돌아오는 건 좋았던 기억들뿐이야
 
-소리쳐, yuh, 'cause we wanna
-sorichyeo, yuh, 'cause we wanna
+다시 혼자 남겨진 이 밤
 
+너의 모습들이 별들이 되어
 
-That's what we all looking for
-That's what we all looking for
+머리 위로 내려요
 
-That's what we all looking for
-That's what we all looking for
+끝없이 쏟아져요
 
-That's what we all looking for
-That's what we all looking for
+함께했었던 아름다웠던
 
-That's what we all looking (one, two, three) for
-That's what we all looking (one, two, three) for
+순간들이 반짝이며
 
+빛나던 기억 끝엔
 
-난 걍 돌아갈 바엔 바로 넘어버려 담장
-nan gyang doragal ba-en baro neomeobeoryeo damjang
+먹구름이 몰려와
 
-(What you want?)
-(What you want?)
+우리의 마지막 장면이
 
-난 원해, 다시 뛰게 할 무언갈, 나의 심장
-nan wonhae, dasi ttwige hal mueon-gal, naui simjang
+빗방울이 되어
 
-(What you want?)
-(What you want?)
+머리 위로 내려요
 
+끝없이 쏟아져요
 
-야밤, 새벽 배송 같은 fresh song
-yabam, saebyeok baesong gateun fresh song
+붙잡고 있던 손을 놓았던
 
-I need that (what you want?)
-I need that (what you want?)
+그 순간이 스며들며
 
-I want the whole world to wake up and realize
-I want the whole world to wake up and realize
+나에게 들어와요
 
+맘속에서 번져요
 
-Some people want this, some people want that
-Some people want this, some people want that
+오늘도 나는
 
-나도 똑같아 십칠년 평생
-nado ttokgata sipchillyeon pyeongsaeng
+우리 그때의 모습 그대로
 
-쫓았었던 love, 쫓았었던 fame
-jjochasseotdeon love, jjochasseotdeon fame
+잊지 못해요
 
-So now, I want the whole world to know my name
-So now, I want the whole world to know my name
-
-
-Crash, smash, rock, mash up
-Crash, smash, rock, mash up
-
-Ooh, take what you want
-Ooh, take what you want
-
-돈, 멋, 명예, love and what?
-don, meot, myeong-ye, love and what?
-
-Ooh, take what you want
-Ooh, take what you want
-
-
-적당히론 배가 차지 않아 (않아)
-jeokdanghiron baega chaji ana (ana)
-
-들이켜, yuh, 마치 하마 (하마)
-deurikyeo, yuh, machi hama (hama)
-
-Smelling like a teen, 마치 Nirvana (Nirvana)
-Smelling like a teen, machi Nirvana (Nirvana)
-
-소리쳐, yuh, 'cause we wanna
-sorichyeo, yuh, 'cause we wanna
-
-
-That's what we all looking for
-That's what we all looking for
-
-That's what we all looking for
-That's what we all looking for
-
-(That's what we all—) da-ra-da-ra-ra
-(That's what we all—) da-ra-da-ra-ra
-
-That's what we all looking (one, two, three) for
-That's what we all looking (one, two, three) for
-
-
-What you want?
-What you want?
-
-What you want?
-What you want?
-
-What you want?
-What you want?
-
-
-What you want?
-What you want?
-
-What you want?
-What you want?
 </div>
 </details>
